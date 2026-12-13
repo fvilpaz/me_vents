@@ -160,148 +160,6 @@
     "source_pdf_url": "./data/beos/OS GRUPO FUNDACIÓN HORIZONTE 12-14_12_2026.pdf"
   },
   {
-    "id": "evt-92612120-2026-12-12-1930-terraza-pool-bar",
-    "title": "Coctel Tramontana Capital · Terraza Pool Bar / Rooftop",
-    "date": "2026-12-12",
-    "time_start": "19:30",
-    "time_end": "21:00",
-    "space": {
-      "id": "terraza-pool-bar",
-      "name": "Terraza Pool Bar / Rooftop",
-      "aliases": [
-        "terraza pool bar",
-        "pool bar",
-        "terraza",
-        "rooftop",
-        "zona pool bar",
-        "sky bar",
-        "ático"
-      ],
-      "area_m2": 180,
-      "max_capacities": {
-        "coctel": 140,
-        "banquete": 70,
-        "imperial": 20
-      },
-      "color_tag": "#e76f51",
-      "location": "Rooftop / Terraza Panorámica"
-    },
-    "setup": {
-      "key": "reunion",
-      "label": "Reunión MICE",
-      "icon": "💼",
-      "description": "Montaje de sala ejecutiva para reunión de trabajo"
-    },
-    "pax": 16,
-    "services": [
-      {
-        "type": "protocolo_hotel",
-        "key": "beo-control",
-        "label": "Catering Manager & Ficha OS",
-        "icon": "📋",
-        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
-      }
-    ],
-    "multi_day": {
-      "is_multi_day": false,
-      "group_name": "Coctel Tramontana Capital",
-      "date_start": "2026-12-12",
-      "date_end": "2026-12-12",
-      "day_index": 1,
-      "total_days": 1,
-      "day_label": "Día 1 de 1"
-    },
-    "operational": {
-      "furniture_summary": "Montaje de sala ejecutiva (16 pax)",
-      "montaje_notes": "F&B Preparar blocs de notas y bolígrafos en cada puesto",
-      "sstt_notes": "AC, conectividad y soporte técnico de sala",
-      "fb_notes": "Alergias e intolerancias:",
-      "menu_notes": "🍴 19:30 a 21:00 - Cóctel - TERRAZA POOL BAR 16 Pax\n- Ensalada templada de queso de cabra y frutos rojos\n- Tosta de salmorejo y bonito\n- Lubina a la plancha con verduras",
-      "dietary_notes": "Alergias e intolerancias:\n2x intolerancia gluten\n2x intolerancia lactosa\n--- Page 2 ---\nMEMALAGA",
-      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
-      "times": {
-        "setup_minutes": 30,
-        "breakdown_minutes": 20
-      }
-    },
-    "manager": "Default Owner SPAIN",
-    "block_id": "92612120",
-    "pm": null,
-    "source_file": "OS COCTEL TRAMONTANA CAPITAL 12_12_2026.pdf",
-    "source_pdf_url": "./data/beos/OS COCTEL TRAMONTANA CAPITAL 12_12_2026.pdf"
-  },
-  {
-    "id": "evt-92612121-2026-12-12-2100-terraza-pool-bar",
-    "title": "Cena Fundación Horizonte · Terraza Pool Bar / Rooftop",
-    "date": "2026-12-12",
-    "time_start": "21:00",
-    "time_end": "23:00",
-    "space": {
-      "id": "terraza-pool-bar",
-      "name": "Terraza Pool Bar / Rooftop",
-      "aliases": [
-        "terraza pool bar",
-        "pool bar",
-        "terraza",
-        "rooftop",
-        "zona pool bar",
-        "sky bar",
-        "ático"
-      ],
-      "area_m2": 180,
-      "max_capacities": {
-        "coctel": 140,
-        "banquete": 70,
-        "imperial": 20
-      },
-      "color_tag": "#e76f51",
-      "location": "Rooftop / Terraza Panorámica"
-    },
-    "setup": {
-      "key": "banquete",
-      "label": "Banquete (Mesas Redondas)",
-      "icon": "🍽️",
-      "description": "Mesas redondas vestidas con mantel y lino, con 8 a 10 comensales por mesa."
-    },
-    "pax": 12,
-    "services": [
-      {
-        "type": "protocolo_hotel",
-        "key": "beo-control",
-        "label": "Catering Manager & Ficha OS",
-        "icon": "📋",
-        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
-      }
-    ],
-    "multi_day": {
-      "is_multi_day": false,
-      "group_name": "Cena Fundación Horizonte",
-      "date_start": "2026-12-12",
-      "date_end": "2026-12-12",
-      "day_index": 1,
-      "total_days": 1,
-      "day_label": "Día 1 de 1"
-    },
-    "operational": {
-      "furniture_summary": "Montaje oficial según OS para 12 pax",
-      "montaje_notes": "Montaje Banquete (Mesas Redondas) para 12 pax según OS",
-      "sstt_notes": "AC, conectividad y soporte técnico de sala",
-      "fb_notes": null,
-      "menu_notes": "🍴 21:00 a 23:00 - Dinner - TERRAZA POOL BAR 12 Pax\n- Croquetas caseras de puchero\n- Tosta de salmorejo y bonito\n- Helado de yogur con fruta fresca\n- Ensalada templada de queso de cabra y frutos rojos\n- Crema fría de melón con jamón",
-      "dietary_notes": null,
-      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
-      "times": {
-        "setup_minutes": 30,
-        "breakdown_minutes": 20
-      }
-    },
-    "manager": "Default Owner SPAIN",
-    "block_id": "92612121",
-    "pm": null,
-    "source_file": "OS CENA FUNDACIÓN HORIZONTE 12_12_2026.pdf",
-    "source_pdf_url": "./data/beos/OS CENA FUNDACIÓN HORIZONTE 12_12_2026.pdf"
-  },
-  {
     "id": "evt-92612129-2026-12-13-0930-multifuncional",
     "title": "Grupo Fundación Horizonte · Sala Multifuncional",
     "date": "2026-12-13",
@@ -381,87 +239,6 @@
     "pm": null,
     "source_file": "OS GRUPO FUNDACIÓN HORIZONTE 12-14_12_2026.pdf",
     "source_pdf_url": "./data/beos/OS GRUPO FUNDACIÓN HORIZONTE 12-14_12_2026.pdf"
-  },
-  {
-    "id": "evt-92612132-2026-12-13-1400-canitas-al-fresco",
-    "title": "Almuerzo Bahía Azul Congresos · Cañitas al Fresco",
-    "date": "2026-12-13",
-    "time_start": "14:00",
-    "time_end": "16:00",
-    "space": {
-      "id": "canitas-al-fresco",
-      "name": "Cañitas al Fresco",
-      "aliases": [
-        "cañitas al fresco",
-        "canitas al fresco",
-        "cañitas maite",
-        "canitas maite",
-        "cañitas",
-        "canitas",
-        "terraza caña by cañitas",
-        "caña by cañitas",
-        "restaurante cañitas",
-        "restaurante"
-      ],
-      "area_m2": 110,
-      "max_capacities": {
-        "coctel": 90,
-        "banquete": 60,
-        "imperial": 22
-      },
-      "color_tag": "#2ec4b6",
-      "location": "Planta Baja Exterior"
-    },
-    "setup": {
-      "key": "banquete",
-      "label": "Banquete (Mesas Redondas)",
-      "icon": "🍽️",
-      "description": "Mesas redondas vestidas con mantel y lino, con 8 a 10 comensales por mesa."
-    },
-    "pax": 35,
-    "services": [
-      {
-        "type": "fb",
-        "key": "finger-buffet",
-        "label": "Almuerzo de Trabajo / Finger Buffet",
-        "icon": "🥪",
-        "details": "Coordinar con cocina el timing exacto de pase de calientes."
-      },
-      {
-        "type": "protocolo_hotel",
-        "key": "beo-control",
-        "label": "Catering Manager & Ficha OS",
-        "icon": "📋",
-        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
-      }
-    ],
-    "multi_day": {
-      "is_multi_day": false,
-      "group_name": "Almuerzo Bahía Azul Congresos",
-      "date_start": "2026-12-13",
-      "date_end": "2026-12-13",
-      "day_index": 1,
-      "total_days": 1,
-      "day_label": "Día 1 de 1"
-    },
-    "operational": {
-      "furniture_summary": "Montaje oficial según OS para 35 pax",
-      "montaje_notes": "Montaje Banquete (Mesas Redondas) para 35 pax según OS",
-      "sstt_notes": "AC, conectividad y soporte técnico de sala",
-      "fb_notes": "Alergias e intolerancias:",
-      "menu_notes": "🍴 14:00 a 16:00 - Lunch - CAÑITAS AL FRESCO 35 Pax\n- Crema fría de melón con jamón\n- Arroz meloso de verduras de temporada\n- Ensalada templada de queso de cabra y frutos rojos\n- Croquetas caseras de puchero",
-      "dietary_notes": "Alergias e intolerancias:\n2x intolerancia gluten\n1x intolerancia lactosa\n--- Page 2 ---\nMEMALAGA",
-      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
-      "times": {
-        "setup_minutes": 30,
-        "breakdown_minutes": 20
-      }
-    },
-    "manager": "Default Owner SPAIN",
-    "block_id": "92612132",
-    "pm": null,
-    "source_file": "OS ALMUERZO BAHÍA AZUL CONGRESOS 13_12_2026.pdf",
-    "source_pdf_url": "./data/beos/OS ALMUERZO BAHÍA AZUL CONGRESOS 13_12_2026.pdf"
   },
   {
     "id": "evt-92612129-2026-12-13-1400-canitas-al-fresco",
@@ -1940,6 +1717,84 @@
     "source_pdf_url": "./data/beos/OS GRUPO NORTE SUR SEGUROS 15-17_12_2026.pdf"
   },
   {
+    "id": "evt-92612170-2026-12-17-1400-terraza-pool-bar",
+    "title": "Almuerzo Casa Jazmín Eventos · Terraza Pool Bar / Rooftop",
+    "date": "2026-12-17",
+    "time_start": "14:00",
+    "time_end": "16:00",
+    "space": {
+      "id": "terraza-pool-bar",
+      "name": "Terraza Pool Bar / Rooftop",
+      "aliases": [
+        "terraza pool bar",
+        "pool bar",
+        "terraza",
+        "rooftop",
+        "zona pool bar",
+        "sky bar",
+        "ático"
+      ],
+      "area_m2": 180,
+      "max_capacities": {
+        "coctel": 140,
+        "banquete": 70,
+        "imperial": 20
+      },
+      "color_tag": "#e76f51",
+      "location": "Rooftop / Terraza Panorámica"
+    },
+    "setup": {
+      "key": "banquete",
+      "label": "Banquete (Mesas Redondas)",
+      "icon": "🍽️",
+      "description": "Mesas redondas vestidas con mantel y lino, con 8 a 10 comensales por mesa."
+    },
+    "pax": 8,
+    "services": [
+      {
+        "type": "fb",
+        "key": "finger-buffet",
+        "label": "Almuerzo de Trabajo / Finger Buffet",
+        "icon": "🥪",
+        "details": "Coordinar con cocina el timing exacto de pase de calientes."
+      },
+      {
+        "type": "protocolo_hotel",
+        "key": "beo-control",
+        "label": "Catering Manager & Ficha OS",
+        "icon": "📋",
+        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
+      }
+    ],
+    "multi_day": {
+      "is_multi_day": false,
+      "group_name": "Almuerzo Casa Jazmín Eventos",
+      "date_start": "2026-12-17",
+      "date_end": "2026-12-17",
+      "day_index": 1,
+      "total_days": 1,
+      "day_label": "Día 1 de 1"
+    },
+    "operational": {
+      "furniture_summary": "Montaje oficial según OS para 8 pax",
+      "montaje_notes": "Montaje Banquete (Mesas Redondas) para 8 pax según OS",
+      "sstt_notes": "AC, conectividad y soporte técnico de sala",
+      "fb_notes": "Alergias e intolerancias:",
+      "menu_notes": "🍴 14:00 a 16:00 - Lunch - TERRAZA POOL BAR 8 Pax\n- Tarta de queso con mermelada de higos\n- Gazpacho de tomate rosa\n- Tosta de salmorejo y bonito\n- Presa a la brasa con verduras asadas",
+      "dietary_notes": "Alergias e intolerancias:\n1x intolerancia gluten\n2x intolerancia lactosa\n--- Page 2 ---\nMEMALAGA",
+      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
+      "times": {
+        "setup_minutes": 30,
+        "breakdown_minutes": 20
+      }
+    },
+    "manager": "Default Owner SPAIN",
+    "block_id": "92612170",
+    "pm": null,
+    "source_file": "OS ALMUERZO CASA JAZMÍN EVENTOS 17_12_2026.pdf",
+    "source_pdf_url": "./data/beos/OS ALMUERZO CASA JAZMÍN EVENTOS 17_12_2026.pdf"
+  },
+  {
     "id": "evt-92612159-2026-12-17-1400-canitas-al-fresco",
     "title": "Grupo Norte Sur Seguros · Cañitas al Fresco",
     "date": "2026-12-17",
@@ -2019,5 +1874,147 @@
     "pm": null,
     "source_file": "OS GRUPO NORTE SUR SEGUROS 15-17_12_2026.pdf",
     "source_pdf_url": "./data/beos/OS GRUPO NORTE SUR SEGUROS 15-17_12_2026.pdf"
+  },
+  {
+    "id": "evt-92612172-2026-12-17-1930-terraza-pool-bar",
+    "title": "Coctel Estrella Polar Viajes · Terraza Pool Bar / Rooftop",
+    "date": "2026-12-17",
+    "time_start": "19:30",
+    "time_end": "21:00",
+    "space": {
+      "id": "terraza-pool-bar",
+      "name": "Terraza Pool Bar / Rooftop",
+      "aliases": [
+        "terraza pool bar",
+        "pool bar",
+        "terraza",
+        "rooftop",
+        "zona pool bar",
+        "sky bar",
+        "ático"
+      ],
+      "area_m2": 180,
+      "max_capacities": {
+        "coctel": 140,
+        "banquete": 70,
+        "imperial": 20
+      },
+      "color_tag": "#e76f51",
+      "location": "Rooftop / Terraza Panorámica"
+    },
+    "setup": {
+      "key": "coctel",
+      "label": "Cóctel (Cocktail)",
+      "icon": "🍸",
+      "description": "Evento social de pie con mesas altas tipo bistró de apoyo y circulación fluida."
+    },
+    "pax": 38,
+    "services": [
+      {
+        "type": "protocolo_hotel",
+        "key": "beo-control",
+        "label": "Catering Manager & Ficha OS",
+        "icon": "📋",
+        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
+      }
+    ],
+    "multi_day": {
+      "is_multi_day": false,
+      "group_name": "Coctel Estrella Polar Viajes",
+      "date_start": "2026-12-17",
+      "date_end": "2026-12-17",
+      "day_index": 1,
+      "total_days": 1,
+      "day_label": "Día 1 de 1"
+    },
+    "operational": {
+      "furniture_summary": "Formato Cóctel / Welcome Drink (38 pax)",
+      "montaje_notes": "Montaje Cóctel (Cocktail) para 38 pax según OS",
+      "sstt_notes": "AC, conectividad y soporte técnico de sala",
+      "fb_notes": null,
+      "menu_notes": "🍴 19:30 a 21:00 - Cóctel - TERRAZA POOL BAR 38 Pax\n- Presa a la brasa con verduras asadas\n- Arroz meloso de verduras de temporada\n- Merluza al horno con salsa verde",
+      "dietary_notes": null,
+      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
+      "times": {
+        "setup_minutes": 30,
+        "breakdown_minutes": 20
+      }
+    },
+    "manager": "Default Owner SPAIN",
+    "block_id": "92612172",
+    "pm": null,
+    "source_file": "OS COCTEL ESTRELLA POLAR VIAJES 17_12_2026.pdf",
+    "source_pdf_url": "./data/beos/OS COCTEL ESTRELLA POLAR VIAJES 17_12_2026.pdf"
+  },
+  {
+    "id": "evt-92612171-2026-12-17-2100-terraza-pool-bar",
+    "title": "Cena Altamira Biotech · Terraza Pool Bar / Rooftop",
+    "date": "2026-12-17",
+    "time_start": "21:00",
+    "time_end": "23:00",
+    "space": {
+      "id": "terraza-pool-bar",
+      "name": "Terraza Pool Bar / Rooftop",
+      "aliases": [
+        "terraza pool bar",
+        "pool bar",
+        "terraza",
+        "rooftop",
+        "zona pool bar",
+        "sky bar",
+        "ático"
+      ],
+      "area_m2": 180,
+      "max_capacities": {
+        "coctel": 140,
+        "banquete": 70,
+        "imperial": 20
+      },
+      "color_tag": "#e76f51",
+      "location": "Rooftop / Terraza Panorámica"
+    },
+    "setup": {
+      "key": "banquete",
+      "label": "Banquete (Mesas Redondas)",
+      "icon": "🍽️",
+      "description": "Mesas redondas vestidas con mantel y lino, con 8 a 10 comensales por mesa."
+    },
+    "pax": 36,
+    "services": [
+      {
+        "type": "protocolo_hotel",
+        "key": "beo-control",
+        "label": "Catering Manager & Ficha OS",
+        "icon": "📋",
+        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
+      }
+    ],
+    "multi_day": {
+      "is_multi_day": false,
+      "group_name": "Cena Altamira Biotech",
+      "date_start": "2026-12-17",
+      "date_end": "2026-12-17",
+      "day_index": 1,
+      "total_days": 1,
+      "day_label": "Día 1 de 1"
+    },
+    "operational": {
+      "furniture_summary": "Montaje oficial según OS para 36 pax",
+      "montaje_notes": "Montaje Banquete (Mesas Redondas) para 36 pax según OS",
+      "sstt_notes": "AC, conectividad y soporte técnico de sala",
+      "fb_notes": null,
+      "menu_notes": "🍴 21:00 a 23:00 - Dinner - TERRAZA POOL BAR 36 Pax\n- Tarta de queso con mermelada de higos\n- Solomillo ibérico con puré de patata\n- Croquetas caseras de puchero\n- Merluza al horno con salsa verde\n- Crema fría de melón con jamón",
+      "dietary_notes": null,
+      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
+      "times": {
+        "setup_minutes": 30,
+        "breakdown_minutes": 20
+      }
+    },
+    "manager": "Default Owner SPAIN",
+    "block_id": "92612171",
+    "pm": null,
+    "source_file": "OS CENA ALTAMIRA BIOTECH 17_12_2026.pdf",
+    "source_pdf_url": "./data/beos/OS CENA ALTAMIRA BIOTECH 17_12_2026.pdf"
   }
 ]
