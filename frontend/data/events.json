@@ -1,93 +1,5 @@
 [
   {
-    "id": "evt-92612210-2026-12-21-0930-multifuncional",
-    "title": "Reunion Casa Jazmín Eventos · Sala Multifuncional",
-    "date": "2026-12-21",
-    "time_start": "09:30",
-    "time_end": "13:30",
-    "space": {
-      "id": "multifuncional",
-      "name": "Sala Multifuncional",
-      "aliases": [
-        "multifuncional",
-        "sala multifuncional",
-        "salon multifuncional",
-        "multi",
-        "gran salon",
-        "multifuntional"
-      ],
-      "area_m2": 160,
-      "max_capacities": {
-        "u_shape": 36,
-        "escuela": 90,
-        "teatro": 140,
-        "banquete": 100,
-        "coctel": 150,
-        "cabaret": 60,
-        "imperial": 30
-      },
-      "color_tag": "#7b2cbf",
-      "location": "Planta Baja / Salón Principal"
-    },
-    "setup": {
-      "key": "escuela",
-      "label": "Escuela (Classroom)",
-      "icon": "🎓",
-      "description": "Filas de mesas rectangulares orientadas al frente con 2 sillas por mesa y espacio para tomar notas."
-    },
-    "pax": 13,
-    "services": [
-      {
-        "type": "fb",
-        "key": "cb-permanente",
-        "label": "Coffee Break Permanente (Non-Stop)",
-        "icon": "☕⚡",
-        "details": "Revisar y reponer termos de leche, hielo, fruta fresca y cápsulas cada 2 horas."
-      },
-      {
-        "type": "fb",
-        "key": "cb-simple",
-        "label": "Coffee Break Estándar",
-        "icon": "☕",
-        "details": "Tener listo y montado exactamente 30 minutos antes del horario pactado en la OS."
-      },
-      {
-        "type": "protocolo_hotel",
-        "key": "beo-control",
-        "label": "Catering Manager & Ficha OS",
-        "icon": "📋",
-        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
-      }
-    ],
-    "multi_day": {
-      "is_multi_day": false,
-      "group_name": "Reunion Casa Jazmín Eventos",
-      "date_start": "2026-12-21",
-      "date_end": "2026-12-21",
-      "day_index": 1,
-      "total_days": 1,
-      "day_label": "Día 1 de 1"
-    },
-    "operational": {
-      "furniture_summary": "Montaje oficial según OS para 13 pax",
-      "montaje_notes": "Montaje Escuela (Classroom) para 13 pax según OS",
-      "sstt_notes": "AC, conectividad y soporte técnico de sala",
-      "fb_notes": null,
-      "menu_notes": "🍴 11:00 a 11:30 - Coffee Break - SALA MULTIFUNCIONAL 13 Pax\n- Café, infusiones y zumos\n- Bollería y fruta de temporada",
-      "dietary_notes": null,
-      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
-      "times": {
-        "setup_minutes": 30,
-        "breakdown_minutes": 20
-      }
-    },
-    "manager": "Default Owner SPAIN",
-    "block_id": "92612210",
-    "pm": null,
-    "source_file": "OS REUNION CASA JAZMÍN EVENTOS 21_12_2026.pdf",
-    "source_pdf_url": "./data/beos/OS REUNION CASA JAZMÍN EVENTOS 21_12_2026.pdf"
-  },
-  {
     "id": "evt-92612219-2026-12-21-0930-estudio-2",
     "title": "Grupo Vértice Logística · Estudio 2",
     "date": "2026-12-21",
@@ -165,87 +77,6 @@
     "pm": null,
     "source_file": "OS GRUPO VÉRTICE LOGÍSTICA 21-23_12_2026.pdf",
     "source_pdf_url": "./data/beos/OS GRUPO VÉRTICE LOGÍSTICA 21-23_12_2026.pdf"
-  },
-  {
-    "id": "evt-92612211-2026-12-21-1400-canitas-al-fresco",
-    "title": "Almuerzo Casa Jazmín Eventos · Cañitas al Fresco",
-    "date": "2026-12-21",
-    "time_start": "14:00",
-    "time_end": "16:00",
-    "space": {
-      "id": "canitas-al-fresco",
-      "name": "Cañitas al Fresco",
-      "aliases": [
-        "cañitas al fresco",
-        "canitas al fresco",
-        "cañitas maite",
-        "canitas maite",
-        "cañitas",
-        "canitas",
-        "terraza caña by cañitas",
-        "caña by cañitas",
-        "restaurante cañitas",
-        "restaurante"
-      ],
-      "area_m2": 110,
-      "max_capacities": {
-        "coctel": 90,
-        "banquete": 60,
-        "imperial": 22
-      },
-      "color_tag": "#2ec4b6",
-      "location": "Planta Baja Exterior"
-    },
-    "setup": {
-      "key": "banquete",
-      "label": "Banquete (Mesas Redondas)",
-      "icon": "🍽️",
-      "description": "Mesas redondas vestidas con mantel y lino, con 8 a 10 comensales por mesa."
-    },
-    "pax": 17,
-    "services": [
-      {
-        "type": "fb",
-        "key": "finger-buffet",
-        "label": "Almuerzo de Trabajo / Finger Buffet",
-        "icon": "🥪",
-        "details": "Coordinar con cocina el timing exacto de pase de calientes."
-      },
-      {
-        "type": "protocolo_hotel",
-        "key": "beo-control",
-        "label": "Catering Manager & Ficha OS",
-        "icon": "📋",
-        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
-      }
-    ],
-    "multi_day": {
-      "is_multi_day": false,
-      "group_name": "Almuerzo Casa Jazmín Eventos",
-      "date_start": "2026-12-21",
-      "date_end": "2026-12-21",
-      "day_index": 1,
-      "total_days": 1,
-      "day_label": "Día 1 de 1"
-    },
-    "operational": {
-      "furniture_summary": "Montaje oficial según OS para 17 pax",
-      "montaje_notes": "Montaje Banquete (Mesas Redondas) para 17 pax según OS",
-      "sstt_notes": "AC, conectividad y soporte técnico de sala",
-      "fb_notes": "Alergias e intolerancias:",
-      "menu_notes": "🍴 14:00 a 16:00 - Lunch - CAÑITAS AL FRESCO 17 Pax\n- Arroz meloso de verduras de temporada\n- Crema fría de melón con jamón\n- Gazpacho de tomate rosa\n- Helado de yogur con fruta fresca",
-      "dietary_notes": "Alergias e intolerancias:\n2x intolerancia gluten\n2x intolerancia lactosa\n--- Page 2 ---\nMEMALAGA",
-      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
-      "times": {
-        "setup_minutes": 30,
-        "breakdown_minutes": 20
-      }
-    },
-    "manager": "Default Owner SPAIN",
-    "block_id": "92612211",
-    "pm": null,
-    "source_file": "OS ALMUERZO CASA JAZMÍN EVENTOS 21_12_2026.pdf",
-    "source_pdf_url": "./data/beos/OS ALMUERZO CASA JAZMÍN EVENTOS 21_12_2026.pdf"
   },
   {
     "id": "evt-92612219-2026-12-21-1400-canitas-al-fresco",
@@ -327,77 +158,6 @@
     "pm": null,
     "source_file": "OS GRUPO VÉRTICE LOGÍSTICA 21-23_12_2026.pdf",
     "source_pdf_url": "./data/beos/OS GRUPO VÉRTICE LOGÍSTICA 21-23_12_2026.pdf"
-  },
-  {
-    "id": "evt-92612212-2026-12-21-2100-terraza-pool-bar",
-    "title": "Cena Faro Nuevo Medios · Terraza Pool Bar / Rooftop",
-    "date": "2026-12-21",
-    "time_start": "21:00",
-    "time_end": "23:00",
-    "space": {
-      "id": "terraza-pool-bar",
-      "name": "Terraza Pool Bar / Rooftop",
-      "aliases": [
-        "terraza pool bar",
-        "pool bar",
-        "terraza",
-        "rooftop",
-        "zona pool bar",
-        "sky bar",
-        "ático"
-      ],
-      "area_m2": 180,
-      "max_capacities": {
-        "coctel": 140,
-        "banquete": 70,
-        "imperial": 20
-      },
-      "color_tag": "#e76f51",
-      "location": "Rooftop / Terraza Panorámica"
-    },
-    "setup": {
-      "key": "banquete",
-      "label": "Banquete (Mesas Redondas)",
-      "icon": "🍽️",
-      "description": "Mesas redondas vestidas con mantel y lino, con 8 a 10 comensales por mesa."
-    },
-    "pax": 24,
-    "services": [
-      {
-        "type": "protocolo_hotel",
-        "key": "beo-control",
-        "label": "Catering Manager & Ficha OS",
-        "icon": "📋",
-        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
-      }
-    ],
-    "multi_day": {
-      "is_multi_day": false,
-      "group_name": "Cena Faro Nuevo Medios",
-      "date_start": "2026-12-21",
-      "date_end": "2026-12-21",
-      "day_index": 1,
-      "total_days": 1,
-      "day_label": "Día 1 de 1"
-    },
-    "operational": {
-      "furniture_summary": "Montaje oficial según OS para 24 pax",
-      "montaje_notes": "Montaje Banquete (Mesas Redondas) para 24 pax según OS",
-      "sstt_notes": "AC, conectividad y soporte técnico de sala",
-      "fb_notes": null,
-      "menu_notes": "🍴 21:00 a 23:00 - Dinner - TERRAZA POOL BAR 24 Pax\n- Arroz meloso de verduras de temporada\n- Solomillo ibérico con puré de patata\n- Gazpacho de tomate rosa\n- Tarta de queso con mermelada de higos\n- Presa a la brasa con verduras asadas",
-      "dietary_notes": null,
-      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
-      "times": {
-        "setup_minutes": 30,
-        "breakdown_minutes": 20
-      }
-    },
-    "manager": "Default Owner SPAIN",
-    "block_id": "92612212",
-    "pm": null,
-    "source_file": "OS CENA FARO NUEVO MEDIOS 21_12_2026.pdf",
-    "source_pdf_url": "./data/beos/OS CENA FARO NUEVO MEDIOS 21_12_2026.pdf"
   },
   {
     "id": "evt-92612220-2026-12-22-0930-estudio-3",
@@ -1976,6 +1736,94 @@
     "source_pdf_url": "./data/beos/OS CENA MIRADOR FARMA 25_12_2026.pdf"
   },
   {
+    "id": "evt-92612260-2026-12-26-0930-multifuncional",
+    "title": "Reunion Norte Sur Seguros · Sala Multifuncional",
+    "date": "2026-12-26",
+    "time_start": "09:30",
+    "time_end": "13:30",
+    "space": {
+      "id": "multifuncional",
+      "name": "Sala Multifuncional",
+      "aliases": [
+        "multifuncional",
+        "sala multifuncional",
+        "salon multifuncional",
+        "multi",
+        "gran salon",
+        "multifuntional"
+      ],
+      "area_m2": 160,
+      "max_capacities": {
+        "u_shape": 36,
+        "escuela": 90,
+        "teatro": 140,
+        "banquete": 100,
+        "coctel": 150,
+        "cabaret": 60,
+        "imperial": 30
+      },
+      "color_tag": "#7b2cbf",
+      "location": "Planta Baja / Salón Principal"
+    },
+    "setup": {
+      "key": "escuela",
+      "label": "Escuela (Classroom)",
+      "icon": "🎓",
+      "description": "Filas de mesas rectangulares orientadas al frente con 2 sillas por mesa y espacio para tomar notas."
+    },
+    "pax": 26,
+    "services": [
+      {
+        "type": "fb",
+        "key": "cb-permanente",
+        "label": "Coffee Break Permanente (Non-Stop)",
+        "icon": "☕⚡",
+        "details": "Revisar y reponer termos de leche, hielo, fruta fresca y cápsulas cada 2 horas."
+      },
+      {
+        "type": "fb",
+        "key": "cb-simple",
+        "label": "Coffee Break Estándar",
+        "icon": "☕",
+        "details": "Tener listo y montado exactamente 30 minutos antes del horario pactado en la OS."
+      },
+      {
+        "type": "protocolo_hotel",
+        "key": "beo-control",
+        "label": "Catering Manager & Ficha OS",
+        "icon": "📋",
+        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
+      }
+    ],
+    "multi_day": {
+      "is_multi_day": false,
+      "group_name": "Reunion Norte Sur Seguros",
+      "date_start": "2026-12-26",
+      "date_end": "2026-12-26",
+      "day_index": 1,
+      "total_days": 1,
+      "day_label": "Día 1 de 1"
+    },
+    "operational": {
+      "furniture_summary": "Montaje oficial según OS para 26 pax",
+      "montaje_notes": "Montaje Escuela (Classroom) para 26 pax según OS",
+      "sstt_notes": "AC, conectividad y soporte técnico de sala",
+      "fb_notes": null,
+      "menu_notes": "🍴 11:00 a 11:30 - Coffee Break - SALA MULTIFUNCIONAL 26 Pax\n- Café, infusiones y zumos\n- Bollería y fruta de temporada",
+      "dietary_notes": null,
+      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
+      "times": {
+        "setup_minutes": 30,
+        "breakdown_minutes": 20
+      }
+    },
+    "manager": "Default Owner SPAIN",
+    "block_id": "92612260",
+    "pm": null,
+    "source_file": "OS REUNION NORTE SUR SEGUROS 26_12_2026.pdf",
+    "source_pdf_url": "./data/beos/OS REUNION NORTE SUR SEGUROS 26_12_2026.pdf"
+  },
+  {
     "id": "evt-92612249-2026-12-26-0930-multifuncional",
     "title": "Grupo Fundación Horizonte · Sala Multifuncional",
     "date": "2026-12-26",
@@ -2057,6 +1905,84 @@
     "source_pdf_url": "./data/beos/OS GRUPO FUNDACIÓN HORIZONTE 24-26_12_2026.pdf"
   },
   {
+    "id": "evt-92612261-2026-12-26-1400-terraza-pool-bar",
+    "title": "Almuerzo Norte Sur Seguros · Terraza Pool Bar / Rooftop",
+    "date": "2026-12-26",
+    "time_start": "14:00",
+    "time_end": "16:00",
+    "space": {
+      "id": "terraza-pool-bar",
+      "name": "Terraza Pool Bar / Rooftop",
+      "aliases": [
+        "terraza pool bar",
+        "pool bar",
+        "terraza",
+        "rooftop",
+        "zona pool bar",
+        "sky bar",
+        "ático"
+      ],
+      "area_m2": 180,
+      "max_capacities": {
+        "coctel": 140,
+        "banquete": 70,
+        "imperial": 20
+      },
+      "color_tag": "#e76f51",
+      "location": "Rooftop / Terraza Panorámica"
+    },
+    "setup": {
+      "key": "banquete",
+      "label": "Banquete (Mesas Redondas)",
+      "icon": "🍽️",
+      "description": "Mesas redondas vestidas con mantel y lino, con 8 a 10 comensales por mesa."
+    },
+    "pax": 38,
+    "services": [
+      {
+        "type": "fb",
+        "key": "finger-buffet",
+        "label": "Almuerzo de Trabajo / Finger Buffet",
+        "icon": "🥪",
+        "details": "Coordinar con cocina el timing exacto de pase de calientes."
+      },
+      {
+        "type": "protocolo_hotel",
+        "key": "beo-control",
+        "label": "Catering Manager & Ficha OS",
+        "icon": "📋",
+        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
+      }
+    ],
+    "multi_day": {
+      "is_multi_day": false,
+      "group_name": "Almuerzo Norte Sur Seguros",
+      "date_start": "2026-12-26",
+      "date_end": "2026-12-26",
+      "day_index": 1,
+      "total_days": 1,
+      "day_label": "Día 1 de 1"
+    },
+    "operational": {
+      "furniture_summary": "Montaje oficial según OS para 38 pax",
+      "montaje_notes": "F&B Preparar blocs de notas y bolígrafos en cada puesto",
+      "sstt_notes": "AC, conectividad y soporte técnico de sala",
+      "fb_notes": "Alergias e intolerancias:",
+      "menu_notes": "🍴 14:00 a 16:00 - Lunch - TERRAZA POOL BAR 38 Pax\n- Crema fría de melón con jamón\n- Ensalada templada de queso de cabra y frutos rojos\n- Tosta de salmorejo y bonito\n- Lubina a la plancha con verduras",
+      "dietary_notes": "Alergias e intolerancias:\n1x intolerancia gluten\n1x intolerancia lactosa\n--- Page 2 ---\nMEMALAGA",
+      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
+      "times": {
+        "setup_minutes": 30,
+        "breakdown_minutes": 20
+      }
+    },
+    "manager": "Default Owner SPAIN",
+    "block_id": "92612261",
+    "pm": null,
+    "source_file": "OS ALMUERZO NORTE SUR SEGUROS 26_12_2026.pdf",
+    "source_pdf_url": "./data/beos/OS ALMUERZO NORTE SUR SEGUROS 26_12_2026.pdf"
+  },
+  {
     "id": "evt-92612249-2026-12-26-1400-canitas-al-fresco",
     "title": "Grupo Fundación Horizonte · Cañitas al Fresco",
     "date": "2026-12-26",
@@ -2136,5 +2062,76 @@
     "pm": null,
     "source_file": "OS GRUPO FUNDACIÓN HORIZONTE 24-26_12_2026.pdf",
     "source_pdf_url": "./data/beos/OS GRUPO FUNDACIÓN HORIZONTE 24-26_12_2026.pdf"
+  },
+  {
+    "id": "evt-92612262-2026-12-26-1930-terraza-pool-bar",
+    "title": "Coctel Tramontana Capital · Terraza Pool Bar / Rooftop",
+    "date": "2026-12-26",
+    "time_start": "19:30",
+    "time_end": "21:00",
+    "space": {
+      "id": "terraza-pool-bar",
+      "name": "Terraza Pool Bar / Rooftop",
+      "aliases": [
+        "terraza pool bar",
+        "pool bar",
+        "terraza",
+        "rooftop",
+        "zona pool bar",
+        "sky bar",
+        "ático"
+      ],
+      "area_m2": 180,
+      "max_capacities": {
+        "coctel": 140,
+        "banquete": 70,
+        "imperial": 20
+      },
+      "color_tag": "#e76f51",
+      "location": "Rooftop / Terraza Panorámica"
+    },
+    "setup": {
+      "key": "coctel",
+      "label": "Cóctel (Cocktail)",
+      "icon": "🍸",
+      "description": "Evento social de pie con mesas altas tipo bistró de apoyo y circulación fluida."
+    },
+    "pax": 20,
+    "services": [
+      {
+        "type": "protocolo_hotel",
+        "key": "beo-control",
+        "label": "Catering Manager & Ficha OS",
+        "icon": "📋",
+        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
+      }
+    ],
+    "multi_day": {
+      "is_multi_day": false,
+      "group_name": "Coctel Tramontana Capital",
+      "date_start": "2026-12-26",
+      "date_end": "2026-12-26",
+      "day_index": 1,
+      "total_days": 1,
+      "day_label": "Día 1 de 1"
+    },
+    "operational": {
+      "furniture_summary": "Formato Cóctel / Welcome Drink (20 pax)",
+      "montaje_notes": "Montaje Cóctel (Cocktail) para 20 pax según OS",
+      "sstt_notes": "AC, conectividad y soporte técnico de sala",
+      "fb_notes": "Alergias e intolerancias:",
+      "menu_notes": "🍴 19:30 a 21:00 - Cóctel - TERRAZA POOL BAR 20 Pax\n- Tarta de queso con mermelada de higos\n- Helado de yogur con fruta fresca\n- Arroz meloso de verduras de temporada",
+      "dietary_notes": "Alergias e intolerancias:\n2x intolerancia gluten\n1x intolerancia lactosa\n--- Page 2 ---\nMEMALAGA",
+      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
+      "times": {
+        "setup_minutes": 30,
+        "breakdown_minutes": 20
+      }
+    },
+    "manager": "Default Owner SPAIN",
+    "block_id": "92612262",
+    "pm": null,
+    "source_file": "OS COCTEL TRAMONTANA CAPITAL 26_12_2026.pdf",
+    "source_pdf_url": "./data/beos/OS COCTEL TRAMONTANA CAPITAL 26_12_2026.pdf"
   }
 ]
