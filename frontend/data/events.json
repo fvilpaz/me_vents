@@ -1,93 +1,5 @@
 [
   {
-    "id": "evt-92612271-2026-12-27-0930-multifuncional",
-    "title": "Reunion Delta Sur Motor · Sala Multifuncional",
-    "date": "2026-12-27",
-    "time_start": "09:30",
-    "time_end": "13:30",
-    "space": {
-      "id": "multifuncional",
-      "name": "Sala Multifuncional",
-      "aliases": [
-        "multifuncional",
-        "sala multifuncional",
-        "salon multifuncional",
-        "multi",
-        "gran salon",
-        "multifuntional"
-      ],
-      "area_m2": 160,
-      "max_capacities": {
-        "u_shape": 36,
-        "escuela": 90,
-        "teatro": 140,
-        "banquete": 100,
-        "coctel": 150,
-        "cabaret": 60,
-        "imperial": 30
-      },
-      "color_tag": "#7b2cbf",
-      "location": "Planta Baja / Salón Principal"
-    },
-    "setup": {
-      "key": "escuela",
-      "label": "Escuela (Classroom)",
-      "icon": "🎓",
-      "description": "Filas de mesas rectangulares orientadas al frente con 2 sillas por mesa y espacio para tomar notas."
-    },
-    "pax": 14,
-    "services": [
-      {
-        "type": "fb",
-        "key": "cb-permanente",
-        "label": "Coffee Break Permanente (Non-Stop)",
-        "icon": "☕⚡",
-        "details": "Revisar y reponer termos de leche, hielo, fruta fresca y cápsulas cada 2 horas."
-      },
-      {
-        "type": "fb",
-        "key": "cb-simple",
-        "label": "Coffee Break Estándar",
-        "icon": "☕",
-        "details": "Tener listo y montado exactamente 30 minutos antes del horario pactado en la OS."
-      },
-      {
-        "type": "protocolo_hotel",
-        "key": "beo-control",
-        "label": "Catering Manager & Ficha OS",
-        "icon": "📋",
-        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
-      }
-    ],
-    "multi_day": {
-      "is_multi_day": false,
-      "group_name": "Reunion Delta Sur Motor",
-      "date_start": "2026-12-27",
-      "date_end": "2026-12-27",
-      "day_index": 1,
-      "total_days": 1,
-      "day_label": "Día 1 de 1"
-    },
-    "operational": {
-      "furniture_summary": "Montaje oficial según OS para 14 pax",
-      "montaje_notes": "Montaje Escuela (Classroom) para 14 pax según OS",
-      "sstt_notes": "AC, conectividad y soporte técnico de sala",
-      "fb_notes": null,
-      "menu_notes": "🍴 11:00 a 11:30 - Coffee Break - SALA MULTIFUNCIONAL 14 Pax\n- Café, infusiones y zumos\n- Bollería y fruta de temporada",
-      "dietary_notes": null,
-      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
-      "times": {
-        "setup_minutes": 30,
-        "breakdown_minutes": 20
-      }
-    },
-    "manager": "Default Owner SPAIN",
-    "block_id": "92612271",
-    "pm": null,
-    "source_file": "OS REUNION DELTA SUR MOTOR 27_12_2026.pdf",
-    "source_pdf_url": "./data/beos/OS REUNION DELTA SUR MOTOR 27_12_2026.pdf"
-  },
-  {
     "id": "evt-92612279-2026-12-27-0930-estudio-2-3",
     "title": "Grupo Órbita Software · Estudio 2 + 3",
     "date": "2026-12-27",
@@ -165,84 +77,6 @@
     "pm": null,
     "source_file": "OS GRUPO ÓRBITA SOFTWARE 27-29_12_2026.pdf",
     "source_pdf_url": "./data/beos/OS GRUPO ÓRBITA SOFTWARE 27-29_12_2026.pdf"
-  },
-  {
-    "id": "evt-92612272-2026-12-27-1400-terraza-pool-bar",
-    "title": "Almuerzo Fundación Horizonte · Terraza Pool Bar / Rooftop",
-    "date": "2026-12-27",
-    "time_start": "14:00",
-    "time_end": "16:00",
-    "space": {
-      "id": "terraza-pool-bar",
-      "name": "Terraza Pool Bar / Rooftop",
-      "aliases": [
-        "terraza pool bar",
-        "pool bar",
-        "terraza",
-        "rooftop",
-        "zona pool bar",
-        "sky bar",
-        "ático"
-      ],
-      "area_m2": 180,
-      "max_capacities": {
-        "coctel": 140,
-        "banquete": 70,
-        "imperial": 20
-      },
-      "color_tag": "#e76f51",
-      "location": "Rooftop / Terraza Panorámica"
-    },
-    "setup": {
-      "key": "banquete",
-      "label": "Banquete (Mesas Redondas)",
-      "icon": "🍽️",
-      "description": "Mesas redondas vestidas con mantel y lino, con 8 a 10 comensales por mesa."
-    },
-    "pax": 16,
-    "services": [
-      {
-        "type": "fb",
-        "key": "finger-buffet",
-        "label": "Almuerzo de Trabajo / Finger Buffet",
-        "icon": "🥪",
-        "details": "Coordinar con cocina el timing exacto de pase de calientes."
-      },
-      {
-        "type": "protocolo_hotel",
-        "key": "beo-control",
-        "label": "Catering Manager & Ficha OS",
-        "icon": "📋",
-        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
-      }
-    ],
-    "multi_day": {
-      "is_multi_day": false,
-      "group_name": "Almuerzo Fundación Horizonte",
-      "date_start": "2026-12-27",
-      "date_end": "2026-12-27",
-      "day_index": 1,
-      "total_days": 1,
-      "day_label": "Día 1 de 1"
-    },
-    "operational": {
-      "furniture_summary": "Montaje oficial según OS para 16 pax",
-      "montaje_notes": "Montaje Banquete (Mesas Redondas) para 16 pax según OS",
-      "sstt_notes": "AC, conectividad y soporte técnico de sala",
-      "fb_notes": null,
-      "menu_notes": "🍴 14:00 a 16:00 - Lunch - TERRAZA POOL BAR 16 Pax\n- Tosta de salmorejo y bonito\n- Solomillo ibérico con puré de patata\n- Ensalada templada de queso de cabra y frutos rojos\n- Merluza al horno con salsa verde",
-      "dietary_notes": null,
-      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
-      "times": {
-        "setup_minutes": 30,
-        "breakdown_minutes": 20
-      }
-    },
-    "manager": "Default Owner SPAIN",
-    "block_id": "92612272",
-    "pm": null,
-    "source_file": "OS ALMUERZO FUNDACIÓN HORIZONTE 27_12_2026.pdf",
-    "source_pdf_url": "./data/beos/OS ALMUERZO FUNDACIÓN HORIZONTE 27_12_2026.pdf"
   },
   {
     "id": "evt-92612279-2026-12-27-1400-canitas-al-fresco",
@@ -324,77 +158,6 @@
     "pm": null,
     "source_file": "OS GRUPO ÓRBITA SOFTWARE 27-29_12_2026.pdf",
     "source_pdf_url": "./data/beos/OS GRUPO ÓRBITA SOFTWARE 27-29_12_2026.pdf"
-  },
-  {
-    "id": "evt-92612270-2026-12-27-1930-terraza-pool-bar",
-    "title": "Coctel Pinar Alto Editorial · Terraza Pool Bar / Rooftop",
-    "date": "2026-12-27",
-    "time_start": "19:30",
-    "time_end": "21:00",
-    "space": {
-      "id": "terraza-pool-bar",
-      "name": "Terraza Pool Bar / Rooftop",
-      "aliases": [
-        "terraza pool bar",
-        "pool bar",
-        "terraza",
-        "rooftop",
-        "zona pool bar",
-        "sky bar",
-        "ático"
-      ],
-      "area_m2": 180,
-      "max_capacities": {
-        "coctel": 140,
-        "banquete": 70,
-        "imperial": 20
-      },
-      "color_tag": "#e76f51",
-      "location": "Rooftop / Terraza Panorámica"
-    },
-    "setup": {
-      "key": "coctel",
-      "label": "Cóctel (Cocktail)",
-      "icon": "🍸",
-      "description": "Evento social de pie con mesas altas tipo bistró de apoyo y circulación fluida."
-    },
-    "pax": 18,
-    "services": [
-      {
-        "type": "protocolo_hotel",
-        "key": "beo-control",
-        "label": "Catering Manager & Ficha OS",
-        "icon": "📋",
-        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
-      }
-    ],
-    "multi_day": {
-      "is_multi_day": false,
-      "group_name": "Coctel Pinar Alto Editorial",
-      "date_start": "2026-12-27",
-      "date_end": "2026-12-27",
-      "day_index": 1,
-      "total_days": 1,
-      "day_label": "Día 1 de 1"
-    },
-    "operational": {
-      "furniture_summary": "Formato Cóctel / Welcome Drink (18 pax)",
-      "montaje_notes": "Montaje Cóctel (Cocktail) para 18 pax según OS",
-      "sstt_notes": "AC, conectividad y soporte técnico de sala",
-      "fb_notes": "Alergias e intolerancias:",
-      "menu_notes": "🍴 19:30 a 21:00 - Cóctel - TERRAZA POOL BAR 18 Pax\n- Tarta de queso con mermelada de higos\n- Solomillo ibérico con puré de patata\n- Gazpacho de tomate rosa",
-      "dietary_notes": "Alergias e intolerancias:\n1x intolerancia gluten\n2x intolerancia lactosa\n--- Page 2 ---\nMEMALAGA",
-      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
-      "times": {
-        "setup_minutes": 30,
-        "breakdown_minutes": 20
-      }
-    },
-    "manager": "Default Owner SPAIN",
-    "block_id": "92612270",
-    "pm": null,
-    "source_file": "OS COCTEL PINAR ALTO EDITORIAL 27_12_2026.pdf",
-    "source_pdf_url": "./data/beos/OS COCTEL PINAR ALTO EDITORIAL 27_12_2026.pdf"
   },
   {
     "id": "evt-92612279-2026-12-28-0930-multifuncional",
@@ -1981,6 +1744,94 @@
     "source_pdf_url": "./data/beos/OS CENA BAHÍA AZUL CONGRESOS 31_12_2026.pdf"
   },
   {
+    "id": "evt-92701012-2027-01-01-0930-multifuncional",
+    "title": "Reunion Tramontana Capital · Sala Multifuncional",
+    "date": "2027-01-01",
+    "time_start": "09:30",
+    "time_end": "13:30",
+    "space": {
+      "id": "multifuncional",
+      "name": "Sala Multifuncional",
+      "aliases": [
+        "multifuncional",
+        "sala multifuncional",
+        "salon multifuncional",
+        "multi",
+        "gran salon",
+        "multifuntional"
+      ],
+      "area_m2": 160,
+      "max_capacities": {
+        "u_shape": 36,
+        "escuela": 90,
+        "teatro": 140,
+        "banquete": 100,
+        "coctel": 150,
+        "cabaret": 60,
+        "imperial": 30
+      },
+      "color_tag": "#7b2cbf",
+      "location": "Planta Baja / Salón Principal"
+    },
+    "setup": {
+      "key": "escuela",
+      "label": "Escuela (Classroom)",
+      "icon": "🎓",
+      "description": "Filas de mesas rectangulares orientadas al frente con 2 sillas por mesa y espacio para tomar notas."
+    },
+    "pax": 31,
+    "services": [
+      {
+        "type": "fb",
+        "key": "cb-permanente",
+        "label": "Coffee Break Permanente (Non-Stop)",
+        "icon": "☕⚡",
+        "details": "Revisar y reponer termos de leche, hielo, fruta fresca y cápsulas cada 2 horas."
+      },
+      {
+        "type": "fb",
+        "key": "cb-simple",
+        "label": "Coffee Break Estándar",
+        "icon": "☕",
+        "details": "Tener listo y montado exactamente 30 minutos antes del horario pactado en la OS."
+      },
+      {
+        "type": "protocolo_hotel",
+        "key": "beo-control",
+        "label": "Catering Manager & Ficha OS",
+        "icon": "📋",
+        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
+      }
+    ],
+    "multi_day": {
+      "is_multi_day": false,
+      "group_name": "Reunion Tramontana Capital",
+      "date_start": "2027-01-01",
+      "date_end": "2027-01-01",
+      "day_index": 1,
+      "total_days": 1,
+      "day_label": "Día 1 de 1"
+    },
+    "operational": {
+      "furniture_summary": "Montaje oficial según OS para 31 pax",
+      "montaje_notes": "Montaje Escuela (Classroom) para 31 pax según OS",
+      "sstt_notes": "AC, conectividad y soporte técnico de sala",
+      "fb_notes": null,
+      "menu_notes": "🍴 11:00 a 11:30 - Coffee Break - SALA MULTIFUNCIONAL 31 Pax\n- Café, infusiones y zumos\n- Bollería y fruta de temporada",
+      "dietary_notes": null,
+      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
+      "times": {
+        "setup_minutes": 30,
+        "breakdown_minutes": 20
+      }
+    },
+    "manager": "Default Owner SPAIN",
+    "block_id": "92701012",
+    "pm": null,
+    "source_file": "OS REUNION TRAMONTANA CAPITAL 01_01_2027.pdf",
+    "source_pdf_url": "./data/beos/OS REUNION TRAMONTANA CAPITAL 01_01_2027.pdf"
+  },
+  {
     "id": "evt-92612309-2027-01-01-0930-estudio-2",
     "title": "Grupo Tramontana Capital · Estudio 2",
     "date": "2027-01-01",
@@ -2058,6 +1909,87 @@
     "pm": null,
     "source_file": "OS GRUPO TRAMONTANA CAPITAL 30-01_01_2027.pdf",
     "source_pdf_url": "./data/beos/OS GRUPO TRAMONTANA CAPITAL 30-01_01_2027.pdf"
+  },
+  {
+    "id": "evt-92701011-2027-01-01-1400-canitas-al-fresco",
+    "title": "Almuerzo Mirador Farma · Cañitas al Fresco",
+    "date": "2027-01-01",
+    "time_start": "14:00",
+    "time_end": "16:00",
+    "space": {
+      "id": "canitas-al-fresco",
+      "name": "Cañitas al Fresco",
+      "aliases": [
+        "cañitas al fresco",
+        "canitas al fresco",
+        "cañitas maite",
+        "canitas maite",
+        "cañitas",
+        "canitas",
+        "terraza caña by cañitas",
+        "caña by cañitas",
+        "restaurante cañitas",
+        "restaurante"
+      ],
+      "area_m2": 110,
+      "max_capacities": {
+        "coctel": 90,
+        "banquete": 60,
+        "imperial": 22
+      },
+      "color_tag": "#2ec4b6",
+      "location": "Planta Baja Exterior"
+    },
+    "setup": {
+      "key": "banquete",
+      "label": "Banquete (Mesas Redondas)",
+      "icon": "🍽️",
+      "description": "Mesas redondas vestidas con mantel y lino, con 8 a 10 comensales por mesa."
+    },
+    "pax": 9,
+    "services": [
+      {
+        "type": "fb",
+        "key": "finger-buffet",
+        "label": "Almuerzo de Trabajo / Finger Buffet",
+        "icon": "🥪",
+        "details": "Coordinar con cocina el timing exacto de pase de calientes."
+      },
+      {
+        "type": "protocolo_hotel",
+        "key": "beo-control",
+        "label": "Catering Manager & Ficha OS",
+        "icon": "📋",
+        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
+      }
+    ],
+    "multi_day": {
+      "is_multi_day": false,
+      "group_name": "Almuerzo Mirador Farma",
+      "date_start": "2027-01-01",
+      "date_end": "2027-01-01",
+      "day_index": 1,
+      "total_days": 1,
+      "day_label": "Día 1 de 1"
+    },
+    "operational": {
+      "furniture_summary": "Montaje oficial según OS para 9 pax",
+      "montaje_notes": "Montaje Banquete (Mesas Redondas) para 9 pax según OS",
+      "sstt_notes": "AC, conectividad y soporte técnico de sala",
+      "fb_notes": "Alergias e intolerancias:",
+      "menu_notes": "🍴 14:00 a 16:00 - Lunch - CAÑITAS AL FRESCO 9 Pax\n- Solomillo ibérico con puré de patata\n- Crema fría de melón con jamón\n- Merluza al horno con salsa verde\n- Croquetas caseras de puchero",
+      "dietary_notes": "Alergias e intolerancias:\n2x intolerancia gluten\n1x intolerancia lactosa\n--- Page 2 ---\nMEMALAGA",
+      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
+      "times": {
+        "setup_minutes": 30,
+        "breakdown_minutes": 20
+      }
+    },
+    "manager": "Default Owner SPAIN",
+    "block_id": "92701011",
+    "pm": null,
+    "source_file": "OS ALMUERZO MIRADOR FARMA 01_01_2027.pdf",
+    "source_pdf_url": "./data/beos/OS ALMUERZO MIRADOR FARMA 01_01_2027.pdf"
   },
   {
     "id": "evt-92612309-2027-01-01-1400-canitas-al-fresco",
@@ -2139,5 +2071,76 @@
     "pm": null,
     "source_file": "OS GRUPO TRAMONTANA CAPITAL 30-01_01_2027.pdf",
     "source_pdf_url": "./data/beos/OS GRUPO TRAMONTANA CAPITAL 30-01_01_2027.pdf"
+  },
+  {
+    "id": "evt-92701010-2027-01-01-2100-terraza-pool-bar",
+    "title": "Cena Mirador Farma · Terraza Pool Bar / Rooftop",
+    "date": "2027-01-01",
+    "time_start": "21:00",
+    "time_end": "23:00",
+    "space": {
+      "id": "terraza-pool-bar",
+      "name": "Terraza Pool Bar / Rooftop",
+      "aliases": [
+        "terraza pool bar",
+        "pool bar",
+        "terraza",
+        "rooftop",
+        "zona pool bar",
+        "sky bar",
+        "ático"
+      ],
+      "area_m2": 180,
+      "max_capacities": {
+        "coctel": 140,
+        "banquete": 70,
+        "imperial": 20
+      },
+      "color_tag": "#e76f51",
+      "location": "Rooftop / Terraza Panorámica"
+    },
+    "setup": {
+      "key": "banquete",
+      "label": "Banquete (Mesas Redondas)",
+      "icon": "🍽️",
+      "description": "Mesas redondas vestidas con mantel y lino, con 8 a 10 comensales por mesa."
+    },
+    "pax": 31,
+    "services": [
+      {
+        "type": "protocolo_hotel",
+        "key": "beo-control",
+        "label": "Catering Manager & Ficha OS",
+        "icon": "📋",
+        "details": "Cualquier variación en aforo o timing debe notificarse de inmediato al Catering Manager."
+      }
+    ],
+    "multi_day": {
+      "is_multi_day": false,
+      "group_name": "Cena Mirador Farma",
+      "date_start": "2027-01-01",
+      "date_end": "2027-01-01",
+      "day_index": 1,
+      "total_days": 1,
+      "day_label": "Día 1 de 1"
+    },
+    "operational": {
+      "furniture_summary": "Montaje oficial según OS para 31 pax",
+      "montaje_notes": "F&B Preparar blocs de notas y bolígrafos en cada puesto",
+      "sstt_notes": "AC, conectividad y soporte técnico de sala",
+      "fb_notes": "Alergias e intolerancias:",
+      "menu_notes": "🍴 21:00 a 23:00 - Dinner - TERRAZA POOL BAR 31 Pax\n- Gazpacho de tomate rosa\n- Merluza al horno con salsa verde\n- Ensalada templada de queso de cabra y frutos rojos\n- Helado de yogur con fruta fresca\n- Croquetas caseras de puchero",
+      "dietary_notes": "Alergias e intolerancias:\n2x intolerancia gluten\n1x intolerancia lactosa\n--- Page 2 ---\nMEMALAGA",
+      "pisos_notes": "Revisar y perfumar sala (Protocolo AURA)",
+      "times": {
+        "setup_minutes": 30,
+        "breakdown_minutes": 20
+      }
+    },
+    "manager": "Default Owner SPAIN",
+    "block_id": "92701010",
+    "pm": null,
+    "source_file": "OS CENA MIRADOR FARMA 01_01_2027.pdf",
+    "source_pdf_url": "./data/beos/OS CENA MIRADOR FARMA 01_01_2027.pdf"
   }
 ]
